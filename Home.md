@@ -1,8 +1,8 @@
 Sternchenhimmel releases
 ========================
 
-Release 0.1
------------
+[[Release 0.1|Release 0.1]]
+-----------------------------------------
 
 The very first release is to test if the idea works out.
 It does!
