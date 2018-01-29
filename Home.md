@@ -1,6 +1,15 @@
 Sternchenhimmel releases
 ========================
 
+Next release
+------------
+
+* wooden housing
+* easier wiring (maybe with wire wrap?)
+* slower transition
+* real random pictures
+* on/off switch
+
 [[Release 0.1|Release 0.1]]
 -----------------------------------------
 
